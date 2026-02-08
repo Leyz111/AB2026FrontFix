@@ -67,5 +67,9 @@ dependencies {
     implementation("androidx.datastore:datastore-preferences:1.2.0")
     implementation("androidx.navigation:navigation-compose:2.7.2")
 
+    implementation("io.coil-kt.coil3:coil-compose:3.3.0")
+    implementation("io.coil-kt.coil3:coil-network-ktor3:3.3.0")
+    implementation("io.github.chouaibmo:rowkalendar:0.0.3")
+    implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.0.3")
 
 }

@@ -1,4 +1,4 @@
-package ru.sicampus.bootcamp2026.screens.navigation
+package ru.sicampus.bootcamp2026.ui.screens.navigation
 
 import ru.sicampus.bootcamp2026.R
 

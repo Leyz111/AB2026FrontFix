@@ -1,4 +1,4 @@
-package ru.sicampus.bootcamp2026.screens
+package ru.sicampus.bootcamp2026.ui.screens.createinvite
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -24,6 +24,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -51,8 +52,7 @@ fun CreateInviteScreen() {
             Text(
                 text = "Создайте встречу",
                 color = Color.Black,
-                fontFamily = FontFamily(androidx.
-                compose.ui.text.font.Font(R.font.montserrat_bold)),
+                fontFamily = FontFamily(Font(R.font.montserrat_bold)),
                 fontSize = 20.sp,
                 modifier = Modifier
                     .padding(top = 5.dp)
@@ -109,7 +109,7 @@ fun CreateInviteScreen() {
                 Spacer(modifier = Modifier.height(30.dp))
 
                 Button(
-                    onClick = { },
+                    onClick = {},
                     shape = RoundedCornerShape(32),
                     modifier = Modifier
                         .fillMaxWidth()
@@ -154,8 +154,7 @@ fun CreateInviteScreen() {
                 ) {
                     Text(text="Создать", color= White,
                         fontSize = 16.sp,
-                        fontFamily = FontFamily(androidx.
-                        compose.ui.text.font.Font(R.font.montserrat_bold)))
+                        fontFamily = FontFamily(Font(R.font.montserrat_bold)))
                 }
             }
         }

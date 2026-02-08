@@ -1,14 +1,11 @@
-package ru.sicampus.bootcamp2026.screens.navigation
+package ru.sicampus.bootcamp2026.ui.screens.navigation
 
-import androidx.compose.foundation.background
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
@@ -29,7 +26,6 @@ fun BottomNavigation(
         BottomBarScreen.Profile
     )
     NavigationBar(
-        modifier = Modifier.background(Color.Transparent)
     ) {
         val backStackEntry by navController.currentBackStackEntryAsState()
         val currentRoute = backStackEntry?.destination?.route
